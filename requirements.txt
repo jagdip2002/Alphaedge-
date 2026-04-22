@@ -1,0 +1,19 @@
+# --- BOT 1 & 2: THE SCOUT & FILTER ---
+# Best for mimicking Chrome to stop 404 errors
+curl_cffi 
+# High-speed parallel scanning of multiple stocks
+aiohttp 
+# To find hidden API endpoints in exchange pages
+beautifulsoup4 
+
+# --- BOT 3: THE ANALYST ---
+# Precision PDF extraction for Profit/Order numbers
+pdfplumber 
+# Required for handling complex Indian filing tables
+pandas 
+
+# --- BOT 4: THE MESSENGER ---
+# Fastest way to ping your phone
+python-telegram-bot 
+# Needed if you decide to check Excel-based results
+openpyxl
